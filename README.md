@@ -53,7 +53,7 @@ To keep this project secure, all sensitive credentials have been excluded. **You
 # 1. Start the AI Microservice
 cd ai_service
 pip install -r requirements.txt
-uvicorn main:app --reload
+python -m uvicorn main:app --reload
 
 # 2. Start the Flutter App
 flutter pub get
